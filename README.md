@@ -14,7 +14,7 @@ A collection of beginner-friendly Python scripts for basic sequence analysis, tr
 8. **`fasta_reader.py`** – FASTA File Reader & Parser
 9. **`fasta_sequence_analyzer.py`** – FASTA Sequence Metrics
 10. **`project10_fasta_analyzer.py`** – Batch FASTA Analysis Tool
-
+11. **`11_dna_motif_finder.py`** - DNA motif finding tool
 ## 🧪 Sample Data
 - `sample.fasta`
 - `sequences.fasta`
